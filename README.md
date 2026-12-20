@@ -5,11 +5,9 @@ It is built as a custom WordPress block theme plus a companion plugin, so the sh
 
 *Ηλεκτρονικό κατάστημα για το κατάστημα υποδημάτων Memphis στη Λάρισα: WooCommerce, ελληνικά και αγγλικά.*
 
-<!-- Screenshots: put images in docs/screenshots/ and uncomment
 ![Home page](docs/screenshots/home.png)
 ![Product page with colour and size buttons](docs/screenshots/product.png)
 ![Size guide pop-up](docs/screenshots/size-guide.png)
--->
 
 ## Features
 
