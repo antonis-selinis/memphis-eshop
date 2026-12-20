@@ -1,0 +1,20 @@
+{
+  "core": null,
+  "phpVersion": "8.2",
+  "plugins": [
+    "./wp-content/plugins/memphis-shop"
+  ],
+  "themes": [
+    "./wp-content/themes/memphis"
+  ],
+  "config": {
+    "WP_DEBUG": true,
+    "WPLANG": "el",
+    "WP_MEMORY_LIMIT": "512M",
+    "WP_MAX_MEMORY_LIMIT": "512M",
+    "SCRIPT_DEBUG": false
+  },
+  "lifecycleScripts": {
+    "afterStart": "npx wp-env run cli wp plugin install woocommerce --activate && npx wp-env run tests-cli wp plugin install woocommerce --activate && npx wp-env run cli wp plugin activate memphis-shop && npx wp-env run cli wp theme activate memphis && npx wp-env run cli wp eval-file wp-content/plugins/memphis-shop/bin/local-host.php --skip-wordpress"
+  }
+}

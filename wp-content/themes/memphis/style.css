@@ -1,0 +1,63 @@
+/*
+Theme Name: Memphis
+Text Domain: memphis
+Version: 0.1.0
+Requires PHP: 8.2
+*/
+
+/* Product cards */
+.woocommerce ul.products li.product a img { border-radius: 22px; background: var(--wp--preset--color--tint); }
+.woocommerce ul.products li.product .woocommerce-loop-product__title { font-family: var(--wp--preset--font-family--body); font-size: 17px; font-weight: 600; }
+.woocommerce ul.products li.product .price { color: var(--wp--preset--color--muted); font-size: 16px; }
+.woocommerce span.onsale { background: var(--wp--preset--color--accent); border-radius: 999px; }
+@media (max-width: 768px) {
+	.woocommerce ul.products[class*="columns-"] li.product { width: 48%; margin-right: 4%; }
+	.woocommerce ul.products[class*="columns-"] li.product:nth-child(2n) { margin-right: 0; }
+}
+
+/* Category tiles */
+.memphis-tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 20px; }
+.memphis-tile { display: flex; flex-direction: column; gap: 12px; text-decoration: none; font-size: 18px; font-weight: 600; }
+.memphis-tile img, .memphis-tile__placeholder { display: block; width: 100%; aspect-ratio: 1 / 1; object-fit: cover; border-radius: 22px; background: var(--wp--preset--color--tint); }
+
+/* Filters */
+.memphis-filters { display: flex; flex-wrap: wrap; align-items: flex-end; gap: 16px; margin: 32px 0 0; padding: 18px 20px; background: var(--wp--preset--color--surface); border-radius: 20px; }
+.memphis-filter { display: flex; flex-direction: column; gap: 6px; border: 0; margin: 0; padding: 0; font-size: 15px; font-weight: 600; }
+.memphis-filter legend { padding: 0; margin-bottom: 6px; }
+.memphis-filter fieldset, .memphis-filters fieldset { display: flex; gap: 8px; }
+.memphis-filters select, .memphis-filters input { font: inherit; font-weight: 400; min-height: 44px; padding: 0 12px; border: 1.5px solid var(--wp--preset--color--border); border-radius: 12px; background: #fff; max-width: 9rem; }
+.memphis-filters button { min-height: 44px; }
+.memphis-filters-toggle { position: absolute; opacity: 0; pointer-events: none; }
+.memphis-filters-button { display: none; }
+@media (max-width: 768px) {
+	/* Phones: filters folded behind a button, compact two-column form when opened. */
+	.memphis-filters-button { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; margin: 28px 0 12px; padding: 0 18px; border: 1.5px solid var(--wp--preset--color--border); border-radius: 999px; background: var(--wp--preset--color--surface); font-size: 15px; font-weight: 600; cursor: pointer; }
+	.memphis-filters-button::after { content: "\25BE"; }
+	.memphis-filters-toggle:checked + .memphis-filters-button::after { content: "\25B4"; }
+	.memphis-filters-toggle:focus-visible + .memphis-filters-button { outline: 2px solid var(--wp--preset--color--accent); outline-offset: 2px; }
+	.memphis-filters { display: none; }
+	.memphis-filters-toggle:checked ~ .memphis-filters { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin: 0; padding: 14px; border-radius: 16px; }
+	.memphis-filters .memphis-filter { font-size: 14px; min-width: 0; }
+	.memphis-filters select, .memphis-filters input { box-sizing: border-box; width: 100%; max-width: none; min-height: 40px; }
+	.memphis-filters fieldset.memphis-filter { grid-column: 1 / -1; display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+	.memphis-filters fieldset.memphis-filter legend { margin-bottom: 6px; }
+	.memphis-filters fieldset.memphis-filter label { display: block; min-width: 0; }
+	.memphis-filters button { grid-column: 1 / -1; width: 100%; }
+}
+
+/* Product page */
+.woocommerce div.product .product_title { font-size: var(--wp--preset--font-size--x-large); }
+.woocommerce div.product p.price { color: var(--wp--preset--color--text); font-size: 24px; font-weight: 600; }
+.woocommerce div.product div.images img { border-radius: 28px; }
+.woocommerce div.product form.cart .button { border-radius: 999px; padding: 16px 28px; background: var(--wp--preset--color--accent); }
+.woocommerce div.product form.cart .button.disabled { opacity: .55; }
+.memphis-3d { position: relative; margin-bottom: 12px; }
+.memphis-3d__toggle { font: inherit; font-size: 14px; font-weight: 600; min-height: 44px; padding: 10px 16px; border: 0; border-radius: 999px; background: var(--wp--preset--color--text); color: #fff; cursor: pointer; }
+.memphis-3d__viewer { width: 100%; aspect-ratio: 1 / 1; margin-top: 12px; border-radius: 28px; background: #EFE4D4; }
+.memphis-3d__viewer[hidden] { display: none; }
+.memphis-3d__ar { position: absolute; bottom: 16px; left: 50%; transform: translateX(-50%); font: inherit; font-weight: 600; padding: 10px 16px; border: 1.5px solid var(--wp--preset--color--muted); border-radius: 999px; background: #fff; }
+.woocommerce div.product .memphis-3d { float: left; clear: left; width: 48%; }
+@media (max-width: 768px) { .woocommerce div.product .memphis-3d { float: none; width: 100%; } }
+
+/* Illustrations and photos on the homepage */
+.memphis-hero img, .memphis-store img { display: block; width: 100%; height: auto; border-radius: 28px; }

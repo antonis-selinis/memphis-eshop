@@ -1,0 +1,12 @@
+.memphis-hidden-select { position: absolute !important; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.variations_form .reset_variations { display: none !important; }
+.memphis-options { display: flex; flex-wrap: wrap; gap: 10px; margin: 6px 0 4px; }
+.memphis-option { font: inherit; font-size: 16px; font-weight: 600; min-width: 52px; min-height: 48px; padding: 0 14px; border-radius: 14px;
+  border: 1.5px solid var(--wp--preset--color--border, #D9C8B2); background: #FFFFFF; color: var(--wp--preset--color--text, #3B2A22); cursor: pointer; }
+.memphis-option[aria-pressed="true"] { background: var(--wp--preset--color--text, #3B2A22); color: #FFFFFF; border-color: var(--wp--preset--color--text, #3B2A22); }
+.memphis-option.is-sold-out, .memphis-option:disabled { background: #EFE7DC; color: #8F7F72; text-decoration: line-through; cursor: not-allowed; }
+.memphis-option:focus-visible { outline: 3px solid var(--wp--preset--color--accent, #9A4424); outline-offset: 2px; }
+
+.memphis-pick-msg { margin: 8px 0 10px; padding: 10px 14px; border-radius: 12px; background: #FBEDE7; color: #8A2E12; font-weight: 600; }
+.memphis-pick-msg[hidden] { display: none; }
+.memphis-options.is-missing .memphis-option:not(:disabled) { border-color: #B23B14; box-shadow: 0 0 0 1px #B23B14 inset; }

@@ -1,0 +1,4 @@
+.memphis-colours { display: flex; align-items: center; gap: 8px; margin: 4px 0 8px; font-size: 14px; color: var(--wp--preset--color--muted, #5C4A3F); }
+.memphis-colours__dots { display: inline-flex; gap: 4px; }
+.memphis-colours__dot { width: 14px; height: 14px; border-radius: 50%; border: 1px solid rgba(59, 42, 34, .25); display: inline-block; }
+.memphis-colours__dot--unknown { background: conic-gradient(#D8C3A5 0 33%, #7A2E2E 0 66%, #8A8580 0); }

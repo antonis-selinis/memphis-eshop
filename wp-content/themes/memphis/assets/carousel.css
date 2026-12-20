@@ -1,0 +1,38 @@
+/* Full-width home page carousel. #F7F2EC is the background of the product photos, so they blend in. */
+.memphis-wc { position: relative; margin-block-start: calc(-1 * var(--wp--style--block-gap, 24px)) !important; background: #F7F2EC; overflow: hidden; }
+.memphis-wc__track { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; }
+.memphis-wc__track::-webkit-scrollbar { display: none; }
+.memphis-wc__track:focus-visible { outline: 3px solid var(--wp--preset--color--accent); outline-offset: -3px; }
+.memphis-wc__slide { flex: 0 0 100%; scroll-snap-align: start; scroll-snap-stop: always; }
+.memphis-wc__inner { box-sizing: border-box; height: clamp(440px, 46vw, 640px); max-width: 1360px; margin: 0 auto; padding: 0 88px; display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); align-items: center; gap: 24px; }
+.memphis-wc__text > * { margin: 0 0 16px; }
+.memphis-wc__eyebrow { color: var(--wp--preset--color--accent); font-size: 14px; font-weight: 600; letter-spacing: 2px; text-transform: uppercase; }
+.memphis-wc__title { font-family: var(--wp--preset--font-family--heading, Literata, serif); font-size: clamp(34px, 4.4vw, 60px); font-weight: 600; line-height: 1.12; color: var(--wp--preset--color--text); }
+.memphis-wc__lead { max-width: 26em; color: var(--wp--preset--color--muted); font-size: 20px; line-height: 1.5; }
+.memphis-wc__price { font-size: 26px; font-weight: 600; }
+.memphis-wc__button { display: inline-flex; align-items: center; min-height: 48px; margin-top: 8px; padding: 0 30px; border-radius: 999px; background: var(--wp--preset--color--accent); color: #fff; font-weight: 600; text-decoration: none; }
+.memphis-wc__button:hover { background: var(--wp--preset--color--text); }
+.memphis-wc__photo { display: block; height: 100%; min-width: 0; }
+.memphis-wc__photo img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.memphis-wc__photo--intro img { object-fit: contain; }
+.memphis-wc__arrow { position: absolute; top: 50%; width: 48px; height: 48px; margin-top: -24px; padding: 0; border: 0; border-radius: 50%; background: #fff; box-shadow: 0 2px 10px rgba(59, 42, 34, .14); cursor: pointer; }
+.memphis-wc__arrow::before { content: ""; display: block; width: 11px; height: 11px; margin: 0 auto; border: solid var(--wp--preset--color--text); border-width: 2.5px 2.5px 0 0; }
+.memphis-wc__arrow--prev { left: 24px; } .memphis-wc__arrow--prev::before { transform: translateX(3px) rotate(-135deg); }
+.memphis-wc__arrow--next { right: 24px; } .memphis-wc__arrow--next::before { transform: translateX(-3px) rotate(45deg); }
+.memphis-wc__bar { position: absolute; left: 0; right: 0; bottom: 14px; display: flex; justify-content: center; align-items: center; pointer-events: none; }
+.memphis-wc__bar button { pointer-events: auto; height: 28px; padding: 0 5px; border: 0; background: none; cursor: pointer; }
+.memphis-wc__dot::before { content: ""; display: block; width: 9px; height: 9px; border-radius: 5px; background: #A8978A; transition: width .3s, background .3s; }
+.memphis-wc__dot.is-active::before { width: 26px; background: var(--wp--preset--color--accent); }
+.memphis-wc__pause { margin-right: 6px; }
+.memphis-wc__pause::before { content: ""; display: block; box-sizing: border-box; width: 11px; height: 13px; border: solid var(--wp--preset--color--muted); border-width: 0 4px; }
+.memphis-wc__pause[aria-pressed="true"]::before { width: 0; border-width: 7px 0 7px 12px; border-color: transparent transparent transparent var(--wp--preset--color--muted); height: 14px; }
+.memphis-wc button:focus-visible, .memphis-wc a:focus-visible { outline: 2px solid var(--wp--preset--color--accent); outline-offset: 2px; }
+@media (max-width: 768px) {
+	.memphis-wc__inner { height: auto; min-height: 100%; padding: 8px 24px 56px; grid-template-columns: 1fr; grid-template-rows: auto 1fr; gap: 4px; align-items: start; }
+	.memphis-wc__photo { order: -1; height: 68vw; max-height: 420px; }
+	.memphis-wc__text > * { margin-bottom: 10px; }
+	.memphis-wc__lead { font-size: 17px; }
+	.memphis-wc__price { font-size: 22px; }
+	.memphis-wc__arrow { display: none; }
+}
+@media (prefers-reduced-motion: reduce) { .memphis-wc__pause { display: none; } .memphis-wc__dot::before { transition: none; } }

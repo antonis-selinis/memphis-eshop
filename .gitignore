@@ -1,0 +1,16 @@
+node_modules/
+wp-content/uploads/
+*.sql
+*.tgz
+*.zip
+*-original.jpg
+.env
+wp-config.php
+wp-content/themes/memphis/assets/images/
+wp-content/themes/memphis/_*/
+docs/superpowers/
+wp-content/plugins/memphis-shop/content/photos*/
+*.jpg
+*.jpeg
+*.png
+*.pdf
