@@ -14,3 +14,6 @@ wp-content/plugins/memphis-shop/content/photos*/
 *.jpeg
 *.png
 *.pdf
+*.bak
+*.bak[0-9]
+wp-content/themes/memphis/_*.php
